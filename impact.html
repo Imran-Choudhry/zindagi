@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Impact & Flood Response | Zindagi Development Organization</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Open Sans', sans-serif; background: #0a0f0d; color: #e0e0e0; line-height: 1.6; }
+        h1, h2, h3, .logo, .nav-links a, .btn { font-family: 'Poppins', sans-serif; }
+        :root { --primary: #2c7a4d; --primary-dark: #1e5a3a; --secondary: #f4a261; --accent: #e76f51; --bg-dark: #0a0f0d; --bg-card: #141a17; --bg-card-hover: #1c2520; --text-light: #e0e0e0; --text-muted: #a0a8a3; --border: #2a352f; --shadow: 0 10px 25px -5px rgba(0,0,0,0.3); }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+        header { background: #060908; border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 100; }
+        nav { display: flex; justify-content: space-between; align-items: center; padding: 15px 0; flex-wrap: wrap; }
+        .logo { display: flex; align-items: center; gap: 12px; }
+        .logo-img { height: 55px; width: auto; }
+        .logo-text h1 { font-size: 1.3rem; color: var(--primary); }
+        .logo-text p { font-size: 0.7rem; color: var(--text-muted); }
+        .nav-links { display: flex; gap: 28px; list-style: none; }
+        .nav-links a { text-decoration: none; font-weight: 600; color: var(--text-light); transition: 0.3s; }
+        .nav-links a:hover, .nav-links a.active { color: var(--primary); }
+        .mobile-menu { display: none; font-size: 1.6rem; cursor: pointer; }
+        .section-title { text-align: center; font-size: 2.2rem; margin-bottom: 16px; color: var(--primary); }
+        .section-sub { text-align: center; max-width: 700px; margin: 0 auto 50px; color: var(--text-muted); }
+        .impact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; }
+        .impact-item { background: var(--bg-card); border-radius: 20px; overflow: hidden; border: 1px solid var(--border); transition: 0.3s; }
+        .impact-item:hover { transform: translateY(-5px); border-color: var(--primary); }
+        .impact-item img { width: 100%; height: 200px; object-fit: cover; background: #1a2a22; }
+        .impact-text { padding: 25px; }
+        .impact-text h3 { color: var(--primary); margin-bottom: 15px; }
+        .stats-banner { background: linear-gradient(135deg, #0d1812, #0a0f0d); padding: 50px 0; border: 1px solid var(--border); border-radius: 30px; margin-bottom: 50px; }
+        .stats-grid { display: flex; justify-content: space-around; flex-wrap: wrap; gap: 30px; text-align: center; }
+        .stats-grid .stat h2 { font-size: 2.5rem; color: var(--secondary); }
+        .footer { background: #060908; padding: 40px 0 20px; text-align: center; border-top: 1px solid var(--border); }
+        .social-icons a { color: var(--text-light); font-size: 1.5rem; margin: 0 12px; transition: 0.3s; }
+        .social-icons a:hover { color: var(--secondary); }
+        .developer-info { margin-top: 20px; padding-top: 20px; border-top: 1px solid var(--border); font-size: 0.9rem; color: var(--text-muted); }
+        .developer-info a { color: var(--secondary); text-decoration: none; }
+        @media (max-width: 768px) {
+            .nav-links { display: none; width: 100%; flex-direction: column; text-align: center; padding: 20px 0; }
+            .nav-links.active { display: flex; }
+            .mobile-menu { display: block; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container">
+        <nav>
+            <div class="logo">
+                <img src="zdo-Logo.png" alt="ZDO Logo" class="logo-img" onerror="this.src='https://placehold.co/200x80/2c7a4d/white?text=ZDO';">
+                <div class="logo-text"><h1>Zindagi Development</h1><p>Dadu | Sindh | Pakistan</p></div>
+            </div>
+            <div class="mobile-menu" id="mobileMenuBtn"><i class="fas fa-bars"></i></div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="impact.html" class="active">Impact</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section style="padding: 80px 0;">
+        <div class="container">
+            <h1 class="section-title">Our Impact & Flood Response 2025</h1>
+            <p class="section-sub">ZDO on the ground responding to devastating floods in Dadu District</p>
+
+            <div class="stats-banner">
+                <div class="stats-grid">
+                    <div class="stat"><h2>818,000+</h2><p>People Affected</p></div>
+                    <div class="stat"><h2>97,330</h2><p>Acres Crops Destroyed</p></div>
+                    <div class="stat"><h2>48,715</h2><p>Homes Damaged</p></div>
+                    <div class="stat"><h2>04</h2><p>Tehsils Responded</p></div>
+                </div>
+            </div>
+
+            <div class="impact-grid">
+                <div class="impact-item">
+                    <img src="https://placehold.co/600x400/1a3a2a/2c7a4d?text=Flood+Relief+Boats" alt="Flood relief">
+                    <div class="impact-text">
+                        <h3>Emergency Flood Response</h3>
+                        <p><strong>Dadu District affected:</strong> 818,000+ people | 97,330 acres crops destroyed | 48,715 homes damaged | 37+ deaths</p>
+                        <p>ZDO responding in all tehsils: DADU, JOHI, MEHR, KN SHAH</p>
+                    </div>
+                </div>
+                <div class="impact-item">
+                    <img src="https://placehold.co/600x400/2c5a3a/f4a261?text=Relief+Packages" alt="Relief packages">
+                    <div class="impact-text">
+                        <h3>Relief Provided</h3>
+                        <p>• Multi-purpose cash for vulnerable families<br>• Dry ration bags & cooked food<br>• Temporary shelter & mosquito nets<br>• Safe drinking water & stitched clothes<br>• Free medical camps & medicines<br>• Hygiene & dignity kits</p>
+                    </div>
+                </div>
+                <div class="impact-item">
+                    <img src="https://placehold.co/600x400/3a2a1a/e76f51?text=Urgent+Needs" alt="Urgent needs">
+                    <div class="impact-text">
+                        <h3>Urgent Needs Identified</h3>
+                        <p>• Repair of partially damaged homes<br>• NFIs (blankets, kitchenware, hygiene kits)<br>• Power generators<br>• Food supplies<br>• Animal livestock support</p>
+                    </div>
+                </div>
+            </div>
+
+            <div style="margin-top: 60px;">
+                <h2 class="section-title">Experience & Achievements</h2>
+                <div class="impact-grid">
+                    <div class="impact-item"><div class="impact-text"><h3>Education Sector</h3><p>Since 2010 — community participation, public-private partnerships, SMC strengthening.</p></div></div>
+                    <div class="impact-item"><div class="impact-text"><h3>Health Sector</h3><p>Health camps, flood emergencies, WASH capacity building.</p></div></div>
+                    <div class="impact-item"><div class="impact-text"><h3>Gender & Women Empowerment</h3><p>Since 2010 — addressing honor killing, domestic violence.</p></div></div>
+                    <div class="impact-item"><div class="impact-text"><h3>Natural Disasters Response</h3><p>Since 2010 — flood relief, early recovery interventions.</p></div></div>
+                    <div class="impact-item"><div class="impact-text"><h3>Capacity Building</h3><p>Training workshops for teachers, CBOs, SMCs, community groups.</p></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <div class="social-icons"><a href="https://www.facebook.com/share/18Asir7VDs/" target="_blank"><i class="fab fa-facebook-f"></i></a></div>
+        <p>© 2025 Zindagi Development Organization – Dadu, Sindh</p>
+        <div class="developer-info">
+            <p><strong>Website Design & Developed by:</strong> <strong style="color: #f4a261;">IC Innovations - Digital Solutions Provider</strong></p>
+            <p><strong>Developer:</strong> Imran Choudhry | <i class="fas fa-phone"></i> 0300-3319242 | <i class="fas fa-envelope"></i> <a href="mailto:consultant.choudhry@gmail.com">consultant.choudhry@gmail.com</a></p>
+        </div>
+    </div>
+</footer>
+<script>
+    const mobileBtn = document.getElementById('mobileMenuBtn');
+    const navLinks = document.getElementById('navLinks');
+    mobileBtn.addEventListener('click', () => { navLinks.classList.toggle('active'); });
+</script>
+</body>
+</html>

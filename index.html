@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <meta name="description" content="Zindagi Development Organization (ZDO) - NGO working in Dadu District, Sindh, Pakistan since 2010">
+    <title>Zindagi Development Organization | Home</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Open Sans', sans-serif; background: #0a0f0d; color: #e0e0e0; line-height: 1.6; }
+        h1, h2, h3, h4, .logo, .nav-links a, .btn { font-family: 'Poppins', sans-serif; }
+        
+        :root {
+            --primary: #2c7a4d;
+            --primary-dark: #1e5a3a;
+            --primary-glow: #3a9e5e;
+            --secondary: #f4a261;
+            --accent: #e76f51;
+            --bg-dark: #0a0f0d;
+            --bg-card: #141a17;
+            --bg-card-hover: #1c2520;
+            --text-light: #e0e0e0;
+            --text-muted: #a0a8a3;
+            --border: #2a352f;
+            --shadow: 0 10px 25px -5px rgba(0,0,0,0.3);
+        }
+
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+        
+        header { background: #060908; border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 100; }
+        nav { display: flex; justify-content: space-between; align-items: center; padding: 15px 0; flex-wrap: wrap; }
+        .logo { display: flex; align-items: center; gap: 12px; }
+        .logo-img { height: 55px; width: auto; }
+        .logo-text h1 { font-size: 1.3rem; font-weight: 700; color: var(--primary); }
+        .logo-text p { font-size: 0.7rem; color: var(--text-muted); }
+        .nav-links { display: flex; gap: 28px; list-style: none; }
+        .nav-links a { text-decoration: none; font-weight: 600; color: var(--text-light); transition: 0.3s; }
+        .nav-links a:hover, .nav-links a.active { color: var(--primary); }
+        .mobile-menu { display: none; font-size: 1.6rem; cursor: pointer; }
+        
+        .btn { display: inline-block; background: var(--primary); color: white; padding: 12px 28px; border-radius: 40px; text-decoration: none; font-weight: 600; transition: 0.3s; border: none; cursor: pointer; }
+        .btn-outline { background: transparent; border: 2px solid var(--primary); color: var(--primary); }
+        .btn-outline:hover { background: var(--primary); color: white; }
+        .btn:hover { background: var(--primary-dark); transform: translateY(-2px); }
+        
+        .hero { padding: 80px 0; background: linear-gradient(135deg, #0a0f0d 0%, #0d1812 100%); }
+        .hero-grid { display: flex; align-items: center; gap: 50px; flex-wrap: wrap; }
+        .hero-content { flex: 1; }
+        .hero-content h1 { font-size: 3rem; line-height: 1.2; margin-bottom: 20px; color: var(--primary); }
+        .hero-content p { font-size: 1.1rem; margin-bottom: 30px; color: var(--text-muted); }
+        .hero-stats { display: flex; gap: 30px; margin-top: 30px; flex-wrap: wrap; }
+        .stat h3 { font-size: 2rem; color: var(--secondary); }
+        .hero-img { flex: 1; text-align: center; }
+        .hero-img img { max-width: 100%; border-radius: 30px; box-shadow: var(--shadow); }
+        
+        section { padding: 80px 0; }
+        .section-title { text-align: center; font-size: 2.2rem; margin-bottom: 16px; color: var(--primary); }
+        .section-sub { text-align: center; max-width: 700px; margin: 0 auto 50px; color: var(--text-muted); }
+        
+        .about-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 40px; }
+        .about-card { background: var(--bg-card); padding: 25px; border-radius: 20px; border: 1px solid var(--border); transition: 0.3s; }
+        .about-card:hover { background: var(--bg-card-hover); transform: translateY(-3px); }
+        .about-card h3 { color: var(--primary); margin-bottom: 15px; }
+        
+        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 35px; }
+        .service-card { background: var(--bg-card); padding: 30px 20px; border-radius: 24px; text-align: center; border: 1px solid var(--border); transition: 0.3s; }
+        .service-card i { font-size: 2.8rem; color: var(--primary); margin-bottom: 20px; }
+        .service-card:hover { background: var(--bg-card-hover); transform: translateY(-5px); border-color: var(--primary); }
+        
+        .footer { background: #060908; padding: 40px 0 20px; text-align: center; border-top: 1px solid var(--border); }
+        .social-icons a { color: var(--text-light); font-size: 1.5rem; margin: 0 12px; transition: 0.3s; }
+        .social-icons a:hover { color: var(--secondary); }
+        .developer-info { margin-top: 20px; padding-top: 20px; border-top: 1px solid var(--border); font-size: 0.9rem; color: var(--text-muted); }
+        .developer-info a { color: var(--secondary); text-decoration: none; }
+        
+        @media (max-width: 768px) {
+            .nav-links { display: none; width: 100%; flex-direction: column; text-align: center; padding: 20px 0; }
+            .nav-links.active { display: flex; }
+            .mobile-menu { display: block; }
+            .hero-content h1 { font-size: 2rem; }
+            .hero-grid { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container">
+        <nav>
+            <div class="logo">
+                <img src="zdo-Logo.png" alt="ZDO Logo" class="logo-img" onerror="this.src='https://placehold.co/200x80/2c7a4d/white?text=ZDO';">
+                <div class="logo-text"><h1>Zindagi Development</h1><p>Dadu | Sindh | Pakistan</p></div>
+            </div>
+            <div class="mobile-menu" id="mobileMenuBtn"><i class="fas fa-bars"></i></div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="impact.html">Impact</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <h1>Zindagi Development Organization</h1>
+                <p><strong>Est. 2010</strong> — A non-government, not-for-profit organization working for sustainable development, equity, and eco-friendly society in Sindh, Pakistan.</p>
+                <a href="contact.html" class="btn">Partner With Us <i class="fas fa-hand-holding-heart"></i></a>
+                <div class="hero-stats">
+                    <div class="stat"><h3>23+</h3><p>Districts Served</p></div>
+                    <div class="stat"><h3>33M+</h3><p>Flood Affected Reached</p></div>
+                    <div class="stat"><h3>20</h3><p>Core Programs</p></div>
+                </div>
+            </div>
+            <div class="hero-img">
+                <img src="https://placehold.co/600x400/1a2a22/2c7a4d?text=ZDO+Team" alt="ZDO Team">
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <h2 class="section-title">Our Vision & Mission</h2>
+            <div class="about-grid">
+                <div class="about-card"><h3><i class="fas fa-eye"></i> Vision</h3><p>"Sustainable development, equitable and eco-friendly society"</p></div>
+                <div class="about-card"><h3><i class="fas fa-bullseye"></i> Mission</h3><p>"Work for development & empowerment of socio-economically disadvantaged & vulnerable people"</p></div>
+                <div class="about-card"><h3><i class="fas fa-calendar-alt"></i> Since 2010</h3><p>Serving communities for over 14 years in Dadu District, Sindh</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="background: #0d1812;">
+        <div class="container">
+            <h2 class="section-title">Core Programs</h2>
+            <div class="services-grid">
+                <div class="service-card"><i class="fas fa-book-open"></i><h3>Education & Learning</h3><p>Non-formal schools, teacher training, scholarships</p></div>
+                <div class="service-card"><i class="fas fa-heartbeat"></i><h3>Reproductive Health</h3><p>Mobile camps, maternal health, WASH initiatives</p></div>
+                <div class="service-card"><i class="fas fa-venus-mars"></i><h3>Gender Equality</h3><p>Women empowerment, addressing GBV</p></div>
+                <div class="service-card"><i class="fas fa-water"></i><h3>Emergency Response</h3><p>Flood relief, food, shelter, medical camps</p></div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <div class="social-icons">
+            <a href="https://www.facebook.com/share/18Asir7VDs/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        </div>
+        <p>© 2025 Zindagi Development Organization – Dadu, Sindh</p>
+        <div class="developer-info">
+            <p><strong>Website Design & Developed by:</strong> <strong style="color: #f4a261;">IC Innovations - Digital Solutions Provider</strong></p>
+            <p><strong>Developer:</strong> Imran Choudhry | <i class="fas fa-phone"></i> 0300-3319242 | <i class="fas fa-envelope"></i> <a href="mailto:consultant.choudhry@gmail.com">consultant.choudhry@gmail.com</a></p>
+        </div>
+    </div>
+</footer>
+
+<script>
+    const mobileBtn = document.getElementById('mobileMenuBtn');
+    const navLinks = document.getElementById('navLinks');
+    mobileBtn.addEventListener('click', () => { navLinks.classList.toggle('active'); });
+</script>
+</body>
+</html>
